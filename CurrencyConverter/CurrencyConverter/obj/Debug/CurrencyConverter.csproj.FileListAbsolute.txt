@@ -1,0 +1,22 @@
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-01.json
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-02.json
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-03.json
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-04.json
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-05.json
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+C:\Users\hp\Downloads\Telegram Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.pdb
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-01.json
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-02.json
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-03.json
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-04.json
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-05.json
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+D:\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+D:\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.AssemblyReference.cache
+D:\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.CoreCompileInputs.cache
+D:\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+D:\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.pdb

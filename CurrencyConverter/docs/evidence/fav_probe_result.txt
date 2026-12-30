@@ -1,0 +1,7 @@
+GRID columns: 2
+COL: من
+COL: إلى
+GRID rows: 2
+ROW: USD | ILS
+ROW: EUR | JOD
+FAVORITES count: 2

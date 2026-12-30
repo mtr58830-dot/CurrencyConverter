@@ -1,0 +1,18 @@
+PASS AT-03 — ILS(01-12-2026)=3.2482
+PASS AT-04 — ILS(05-12-2026)=3.2839
+PASS AT-05 — عدد العملات=11 (المطلوب 11)
+PASS AT-06 — add1=True add2=False count=1 (المطلوب count=1)
+PASS AT-07 — زر مزدوج نُفّذ → OpenConverter(USD, ILS) calls=1
+PASS AT-09 — 100 USD→ILS=328.3900 (المطلوب 328.3900)
+PASS AT-10 — 100 ILS→EGP=1637.6869 (المطلوب ≈1637.6869)
+PASS AT-11 — 100 EGP→ILS=6.1062 (المطلوب ≈6.1062)
+PASS AT-12 — 100 ILS→USD=30.4516 (المطلوب ≈30.4516)
+PASS AT-13 — عدد=5 min=3.2482 max=3.2904 avg=3.26928
+PASS AT-14 — عدد الأيام=3 (المطلوب 3)
+PASS AT-15 — lblInfo.Text=لا توجد بيانات في الفترة المحددة. (المطلوب لا توجد بيانات في الفترة المحددة.)
+PASS AT-16 — lblInfo.Text=تاريخ البداية يجب ألا يتجاوز تاريخ النهاية. (المطلوب تاريخ البداية يجب ألا يتجاوز تاريخ النهاية.)
+PASS AT-17 — success=0 failed=1 dayCount=5 (المطلوب failed=1 واستمرار)
+PASS AT-18 — سالب=True نص=True فارغ=True صالح=True
+PASS AT-19 — عدد=5 min=0.709 max=0.709 avg=0.709
+PASS AT-20 — count بعد EndSession=0 (المطلوب 0)
+PASS AT-22 — add=True remove=True count=0 (المطلوب 0)

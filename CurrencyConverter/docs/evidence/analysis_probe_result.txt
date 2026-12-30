@@ -1,0 +1,22 @@
+CURRENCY items: ILS,JOD,EGP,SAR,AED,KWD,QAR,BHD,OMR,TRY
+CURRENCY contains USD: False
+INVOKE OK
+STATUS(ILS 01-05): عدد الأيام: 5 | الأدنى: 3.2482 | الأعلى: 3.2904 | المتوسط: 3.26928
+INFO visible: False
+SERIES count: 1
+POINT: 0 = 3.2482
+POINT: 0 = 3.2658
+POINT: 0 = 3.2581
+POINT: 0 = 3.2904
+POINT: 0 = 3.2839
+SERIES points: 5
+INVOKE OK
+STATUS(ILS 03-09): عدد الأيام: 3 | الأدنى: 3.2581 | الأعلى: 3.2904 | المتوسط: 3.2774666666666666666666666667
+INVOKE OK
+NODATA status: عدد الأيام: 0 | الأدنى: — | الأعلى: — | المتوسط: —
+NODATA info changed: True
+SERIES count after nodata: 0
+INVOKE OK
+REVERSED info changed: True
+INVOKE OK
+STATUS(JOD): عدد الأيام: 5 | الأدنى: 0.709 | الأعلى: 0.709 | المتوسط: 0.709

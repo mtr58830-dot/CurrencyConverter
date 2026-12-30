@@ -1,0 +1,4 @@
+RESULT(100 USD->ILS): النتيجة: 328.3900
+AFTER SWAP: from=ILS to=USD | النتيجة: 30.4516
+RESULT(after convert click): النتيجة: 30.4516
+FAVORITES count: 1 pairs: (ILS, USD)
